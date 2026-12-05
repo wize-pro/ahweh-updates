@@ -1,0 +1,12 @@
+dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNE1uaWs3VVc2Q2VaeWp5MmQzSitMblQwRnNJVHljcVJTRzBkTmw1L00yMDVOaURkeVRTWGJVOWR1dU5UbEZkZitOcC9KbktHTzBRYTI0azFpTy8xSnByN0tnNEVWL0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDMxNjc4CWZpbGU6aWNvbnMuanNvbgpMZXZzdHJiSlN6ZVFpTTBESG4wT1ExeHN6WUdQdHY2ZnFNd0FQUXIwU0ExSkIwa2xMeVppaTQzNkIrN3JORlNsZk10RzlXd291WU9DbDFBcDViUHRBZz09Cg==
+{
+  "kind": "ahweh-icons",
+  "format": 1,
+  "version": 1,
+  "icons": [
+    { "key": "w_ice-lolly", "nameAr": "بوظة عالعود", "nameEn": "Ice lolly", "group": "food", "paths": ["M7 7.5a5 5 0 0 1 10 0v7a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 14.5Z", "M10.5 16v4.5a1.5 1.5 0 0 0 3 0V16", "M10 7.5v5", "M14 7.5v5"] },
+    { "key": "w_glass-bottle", "nameAr": "قنينة قزاز", "nameEn": "Glass bottle", "group": "drinks", "paths": ["M10 2h4v1.5h-4z", "M10.5 3.5v1c0 3-3 4-3 7.5 0 1.5.75 1.75.75 3s-.75 1.5-.75 3v2a1.5 1.5 0 0 0 1.5 1.5h6a1.5 1.5 0 0 0 1.5-1.5v-2c0-1.5-.75-1.75-.75-3s.75-1.5.75-3c0-3.5-3-4.5-3-7.5v-1", "M8.5 10.5h7"] },
+    { "key": "w_longneck-bottle", "nameAr": "قنينة قزاز طويلة", "nameEn": "Long-neck bottle", "group": "drinks", "paths": ["M10.5 2h3v1.5h-3z", "M10.5 3.5v4.5c0 1.75-2 2-2 4v8a1.5 1.5 0 0 0 1.5 1.5h4a1.5 1.5 0 0 0 1.5-1.5v-8c0-2-2-2.25-2-4v-4.5", "M8.5 14h7", "M8.5 18h7"] },
+    { "key": "w_wine-bottle", "nameAr": "قنينة نبيد", "nameEn": "Wine bottle", "group": "drinks", "paths": ["M10.5 2h3v6c0 1.5 2.5 2 2.5 4v8a1.5 1.5 0 0 1-1.5 1.5h-5a1.5 1.5 0 0 1-1.5-1.5v-8c0-2 2.5-2.5 2.5-4z", "M8 15h8"] }
+  ]
+}
