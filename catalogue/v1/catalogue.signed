@@ -1,8 +1,8 @@
-dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNE1uaWs3VVc2Q2VnUFV1NWptUWxRNCtNMEh5Ri9QTXduVlFXOFc0ZEZNS3R1WVVQOWg0WU1LbndRUXFyMmJGajh5SWxUMDZWZ1ZQS2pxbVBsNGhFelY0NUxOYStmVGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDcyMDcwCWZpbGU6Y2F0YWxvZ3VlLmpzb24KNDdXK0xnN1JvbXpjVU56OThQS1lrS3QvSytuUkRRVU9yL3lpQ0NML2xIbXRlYU1RRFJobXdxT2p6aDhtK2VmYUFjMmd4OXZGaStrTmFlVEd1ZkszQUE9PQo=
+dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNE1uaWs3VVc2Q1h2UTR4eEVqUWNTekZJYXdKa1dQd2FwMERBZjk4N1JqblRpYjJHYzdrMC84U3RRQzJiQkU4Si9kUlhiNWIwTnhpL3ZXRWVQdzhMZjg4TkFwQk5jVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg1NjEzCWZpbGU6Y2F0YWxvZ3VlLmpzb24KRXVmOGZTYjBGWCtjZm5kQXdaWG5Pc1BsWDlqS0FOZ2JhS1YwRkRDUmF6VWtCcnJpR2JmNThpdjdOai9LdlhrVS9KYUNqalFiVzUwUlltaVlxS2dTQVE9PQo=
 {
   "kind": "ahweh-catalogue",
   "format": 1,
-  "version": 5,
+  "version": 6,
   "brands": [
     { "key": "pepsi", "nameAr": "بيبسي", "nameEn": "Pepsi" },
     { "key": "cocacola", "nameAr": "كوكا كولا", "nameEn": "Coca-Cola" },
@@ -46,7 +46,8 @@ dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNE1uaWs3
     { "key": "bread", "nameAr": "خبز", "nameEn": "Bread" },
     { "key": "cheese", "nameAr": "جبنة", "nameEn": "Cheese" },
     { "key": "zaatar", "nameAr": "زعتر", "nameEn": "Zaatar" },
-    { "key": "labneh", "nameAr": "لبنة", "nameEn": "Labneh" }
+    { "key": "labneh", "nameAr": "لبنة", "nameEn": "Labneh" },
+    { "key": "salt", "nameAr": "ملح", "nameEn": "Salt" }
   ],
   "groups": [
     { "key": "hot", "nameAr": "مشروبات سخنة", "nameEn": "Hot drinks", "color": "#7b4a2b", "icon": "coffee", "items": [
